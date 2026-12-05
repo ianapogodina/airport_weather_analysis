@@ -12,7 +12,7 @@ POSTGRES_PORT = os.getenv("POSTGRES_PORT", "5432")
 
 # собираем строку подключения
 DATABASE_URL = URL.create(
-    drivername="postgresql",
+    drivername="postgresql+psycopg2",
     username=POSTGRES_USER,
     password=POSTGRES_PASSWORD,
     host=POSTGRES_HOST,
